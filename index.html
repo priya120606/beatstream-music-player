@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeatStream - Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">🎵 BeatStream</div>
+            <nav>
+                <ul>
+                    <li id="nav-home" class="active" onclick="showSection('home')">🏠 Home</li>
+                    <li id="nav-search" onclick="showSection('search')">🔍 Search</li>
+                    <li id="nav-library" onclick="showSection('library')">📚 Your Library</li>
+                </ul>
+                <div class="nav-section">
+                    <p>➕ Create Playlist</p>
+                    <p>🤍 Liked Songs</p>
+                </div>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-header">
+                <div class="search-bar">
+                    <input type="text" placeholder="What do you want to listen to?">
+                </div>
+                <div class="header-right">
+                    <button id="theme-toggle" onclick="toggleTheme()">☀️ Light Mode</button>
+                    <div class="user-info">👤 Priya</div>
+                </div>
+            </header>
+
+            <section class="shelf">
+                <h2>Latest Hits</h2>
+                <div class="song-grid">
+                    <div class="card" onclick="playSong('Manasilaayo', 'Anirudh', 'images/manasilaayo.png')">
+                        <img src="images/manasilaayo.png">
+                        <h3>Manasilaayo</h3>
+                        <p>Vettaiyan</p>
+                    </div>
+                    <div class="card" onclick="playSong('Hey Minnale', 'G.V. Prakash', 'images/hey_minnale.png')">
+                        <img src="images/hey_minnale.png">
+                        <h3>Hey Minnale</h3>
+                        <p>Amaran</p>
+                    </div>
+                    <div class="card" onclick="playSong('Whistle Podu', 'Yuvan Shankar', 'images/whistle_podu.png')">
+                        <img src="images/whistle_podu.png">
+                        <h3>Whistle Podu</h3>
+                        <p>GOAT</p>
+                    </div>
+                    <div class="card" onclick="playSong('Golden Sparrow', 'Dhanush', 'images/golden_sparrow.png')">
+                        <img src="images/golden_sparrow.png">
+                        <h3>Golden Sparrow</h3>
+                        <p>NEEK</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="shelf">
+                <h2>Recently Played</h2>
+                <div class="song-grid">
+                    <div class="card" onclick="playSong('Water Packet', 'Santhosh Narayanan', 'images/water_packet.png')">
+                        <img src="images/water_packet.png">
+                        <h3>Water Packet</h3>
+                        <p>Raayan</p>
+                    </div>
+                    <div class="card" onclick="playSong('Railin Oligal', 'G.V. Prakash Kumar', 'images/railin_oligal.png')">
+                        <img src="images/railin_oligal.png">
+                        <h3>Railin Oligal</h3>
+                        <p>Blue Star</p>
+                    </div>
+                    <div class="card" onclick="playSong('Urugi Urugi', 'Siddhu Kumar', 'images/urugi_urugi.png')">
+                        <img src="images/urugi_urugi.png">
+                        <h3>Urugi Urugi</h3>
+                        <p>Joe</p>
+                    </div>
+                    <div class="card" onclick="playSong('Badass', 'Anirudh', 'images/badass.png')">
+                        <img src="images/badass.png">
+                        <h3>Badass</h3>
+                        <p>Leo</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="player-bar">
+        <div class="now-playing">
+            <img src="images/manasilaayo.png" id="foot-img">
+            <div class="track-info">
+                <h4 id="foot-title">Manasilaayo</h4>
+                <p id="foot-artist">Vettaiyan</p>
+            </div>
+            <span class="heart">🤍</span>
+        </div>
+
+        <div class="controls">
+            <div class="playback-buttons">
+                <span>🔀</span> <span>⏮</span>
+                <button class="play-circle" id="master-play">▶</button>
+                <span>⏭</span> <span>🔁</span>
+            </div>
+            <div class="progress-container">
+                <span>1:24</span>
+                <div class="bar"><div class="fill" id="prog"></div></div>
+                <span>3:45</span>
+            </div>
+        </div>
+
+        <div class="volume">
+            <span>🔊</span>
+            <div class="vol-bar">
+              <div class="vol-fill" id="volume-control"></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
